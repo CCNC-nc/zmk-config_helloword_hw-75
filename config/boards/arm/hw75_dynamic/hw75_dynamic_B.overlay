@@ -4,6 +4,7 @@
  */
 
 &ssd16xx {
+	vcom = <0xFFFF 0xFFF8>;
 	full {
 		lut = [
 			A0 90 50 00 00 00 00 00 00 00
